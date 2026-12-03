@@ -1,3 +1,18 @@
+# [2.0.0](https://github.com/acadevmy/eslint-plugin/compare/v1.3.0...v2.0.0) (2026-12-03)
+
+
+* feat!: support eslint 10 and angular 22 ([a69c38a](https://github.com/acadevmy/eslint-plugin/commit/a69c38ab81f2b5b6e91d5ea77f5a761ebd50e66d))
+
+
+### BREAKING CHANGES
+
+* [secure] 8 is no longer supported (peer eslint ^9.38.0 ||
+^10.0.0) and Node.js ^22.22.3 || >=24.15.0 is required. The [secure]
+configurations target angular-eslint 22.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Co-authored-by: multica-agent <github@multica.ai>
+
 # [1.3.0](https://github.com/acadevmy/eslint-plugin/compare/v1.2.0...v1.3.0) (2025-02-11)
 
 
